@@ -1,5 +1,6 @@
 const express = require('express');
 const dotenv = require('dotenv');
+const cors = require('cors');
 const connectDB = require('./config/dbconfig');
 
 // Load environment variables
@@ -9,6 +10,9 @@ dotenv.config();
 connectDB();
 
 const app = express();
+
+// Enable CORS
+app.use(cors());
 
 // Body Parser Middleware
 app.use(express.json());
