@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "scripts": {
     "start": "node server.js",
-    "dev": "node server.js"
+    "dev": "node server.js",
+    "build": "echo 'Building backend... No build step required'"
   },
   "dependencies": {
     "dotenv": "^17.4.2",
